@@ -83,7 +83,13 @@ class ContractTests(unittest.TestCase):
 
     def test_manifest_and_no_private_runtime(self):
         manifest = json.loads((ROOT/'skills/ops-security/dependencies.json').read_text())
-        self.assertEqual({s['id'] for s in manifest['software']}, {'python'})
+        scoped = [s for s in manifest['software'] if 'scope-contract' in s['applies_to']]
+        self.assertEqual({s['id'] for s in scoped}, {'python'})
+        self.assertTrue(scoped[0]['required'])
+        self.assertEqual({s['id'] for s in manifest['software']},
+                         {'python', 'pygobject', 'gtk-gdk-pango', 'tzdata', 'xvfb',
+                          'openssh', 'openssl', 'bitwarden', 'systemd'})
+        self.assertTrue(all(not s['required'] for s in manifest['software'] if s['id'] != 'python'))
         self.assertEqual(manifest['network'], [])
         self.assertEqual(manifest['credentials'], [])
         self.assertFalse(any(p.is_symlink() for p in ROOT.rglob('*')))

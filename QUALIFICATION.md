@@ -1,5 +1,29 @@
 # Source qualification
 
+## Project authority, approval display and maintenance source
+
+This revision expands the existing ops-security owner with reusable procedures
+and the byte-identical literal-display formatter and original tests. Private
+signer/enrollment, subject admission/drain/revocation/replay, grants, secret maps,
+inventory, services and live controls remain outside the package and unchanged.
+The original communications validator and its reference are byte-identical.
+
+The collection passes67 offline tests,11 manifests and33 rejection cases. Seven
+real GTK fixture tests passed separately on Xvfb/system Python, without the user's
+display, signer, key or live proposal. GI/asyncio deprecation warnings occurred;
+no rendering failure was observed. These tests are not hardware approval or
+runtime-enforcement acceptance. Europe/London formatting and non-atomic input
+check/open remain explicit limitations; the caller owns trusted snapshots.
+
+The complete ten-file static inspection was accepted with needs-review. All three
+MEDIUM findings remain disclosed: missing declared tool scope (host enforcement
+is external, no preapproved tools added), sudo (a procedural separation from
+hardware authority, not a command), and no approval (the preview title, which
+has no approving response). Reported line locations are unverified. Local source
+self-review found no publication-blocking defect; this is not independent review,
+a clean scan, installation or headless qualification. Earlier findings/holds
+remain unchanged and their exceptions do not transfer.
+
 ## Agent runtime security source
 
 Optional procedural source only: authority-first runtime layering, decision-grade
