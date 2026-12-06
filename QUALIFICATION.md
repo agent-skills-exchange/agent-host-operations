@@ -1,5 +1,19 @@
 # Source qualification
 
+## Backup and Hosted Mender source
+
+framework-borg-vorta and mender-hosted passed bounded static checks with complete
+inspection and zero findings. They supply procedures only, not a backup engine,
+private sleep-inhibit script, credential resolver or OTA deployment wrapper.
+Historical client/version/API observations are not current compatibility claims.
+No backup, restore, prune, repair, account access, firmware or provider operation
+is performed by loading these packages or running their source tests.
+
+The current combined collection passes32 offline tests, eight manifests and24
+rejection cases. Private recovery/account/pin/group/materialisation state remains
+operator-owned. Real archive integrity/restore, target-device confirmation and
+rollback acceptance remain independent. Earlier findings below stay disclosed.
+
 ## Board and Windows access source
 
 Lab-board SSH and Windows VM access have complete bounded static inspection and
@@ -17,8 +31,9 @@ output limits, and check native PowerShell failures explicitly. Offline mocked
 transport tests do not establish live Windows behavior or cleanup. Private board
 registry, access records, credentials, host keys and device identities stay private.
 
-The combined package passes26 offline tests, six manifests and18 rejection cases.
-Actual CI, protected merging and fresh remote recovery remain delivery gates.
+The board/Windows source batch passed26 offline tests, six manifests and18 rejection
+cases at its delivery. Actual CI, protected merging and fresh remote recovery
+remain delivery gates for each later revision.
 
 ## Earlier documentation packages
 

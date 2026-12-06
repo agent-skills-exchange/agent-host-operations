@@ -16,7 +16,7 @@ def text(name):
 class HostGuidance(unittest.TestCase):
     def test_collection_contains_independent_procedural_packages(self):
         index = json.loads((ROOT/'dependencies.json').read_text())
-        self.assertEqual(set(index['skills']), NAMES | {'ops-security', 'lab-board-ssh', 'windows-vm-access'})
+        self.assertEqual(set(index['skills']), NAMES | {'ops-security', 'lab-board-ssh', 'windows-vm-access', 'framework-borg-vorta', 'mender-hosted'})
         for name in NAMES:
             path = ROOT/'skills'/name
             self.assertEqual({p.name for p in path.iterdir()},
