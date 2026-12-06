@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "features": [
+    "guidance",
+    "operator-procedure"
+  ],
+  "platforms": [
+    {
+      "id": "operator-host",
+      "os": "linux",
+      "distribution": "any",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "architectures": [
+        "any"
+      ],
+      "applies_to": [
+        "guidance",
+        "operator-procedure"
+      ],
+      "support": {
+        "status": "declared",
+        "evidence": []
+      }
+    }
+  ],
+  "hosts": [
+    {
+      "id": "separately-authorised-operator-and-target",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": true,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "support": {
+        "status": "declared",
+        "evidence": []
+      }
+    }
+  ],
+  "software": [
+    {
+      "id": "preloop",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "preloop",
+        "source": "https://preloop.ai/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "systemd",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "systemd",
+        "source": "https://systemd.io/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "gh",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "gh",
+        "source": "https://cli.github.com/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "node",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "node",
+        "source": "https://nodejs.org/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "npm",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "npm",
+        "source": "https://www.npmjs.com/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "aikido-mcp",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "aikido-mcp",
+        "source": "https://www.aikido.dev/",
+        "instructions": "dependency-notes.md"
+      }
+    }
+  ],
+  "skills": [],
+  "network": [],
+  "credentials": [],
+  "lockfiles": []
+}

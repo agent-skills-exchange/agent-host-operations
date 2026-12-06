@@ -8,6 +8,8 @@ permission to operate a host. Other mapped host-operation source remains pending
 
 Additional optional procedures:
 
+- [Agent runtime security](skills/agent-runtime-security/SKILL.md): authority-first
+  runtime layering, decision-grade prompts, enrollment and evidence boundaries.
 - [Self-hosted Foundries](skills/foundries-self-hosted/SKILL.md): separate factory
   trust, login/TUF/OTA evidence, client/build limits and recovery boundaries.
 - [Hetzner Robot](skills/hetzner-robot/SKILL.md): exact host/reset/Rescue decisions,

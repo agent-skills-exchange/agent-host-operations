@@ -31,6 +31,9 @@
     },
     "browser-authenticated-research": {
       "manifest": "skills/browser-authenticated-research/dependencies.json"
+    },
+    "agent-runtime-security": {
+      "manifest": "skills/agent-runtime-security/dependencies.json"
     }
   },
   "development": {

@@ -1,9 +1,27 @@
 # Source qualification
 
+## Agent runtime security source
+
+Optional procedural source only: authority-first runtime layering, decision-grade
+confirmation, exact allow/deny/audit evidence, credential-custody and enrollment
+limits. No live policy, hook, credential, service, broker or review helper shipped
+or changed. The collection passes47 offline tests,11 manifests and33 rejection
+cases; these do not prove runtime enforcement or headless operation.
+
+The new package has complete bounded static inspection and an accepted scanner
+decision with needs-review recommendation. Two MEDIUM findings remain disclosed:
+auth=false in a specifically scoped historical single-refresh-holder OAuth setting,
+and npx startup in discussion of a historical inherited-prefix failure. Neither
+is an active configuration or runnable unpinned launcher; the text explicitly
+requires current supported interfaces and forbids automatic installation or
+credential changes. Local source review found no publication-blocking defect;
+this is not a clean scan, independent review or live operational approval.
+Earlier reviewed findings and held candidates below remain unchanged.
+
 ## Self-hosted Foundries and Hetzner Robot source
 
 Both optional packages passed bounded static checks with complete inspection and
-zero findings. The combined collection passes39 offline tests, ten manifests and30
+zero findings. At that delivery the combined collection passed39 offline tests, ten manifests and30
 rejection cases. Private account, host, device, credential, trust and recovery
 state is not shipped. Loading guidance and running source tests perform no live
 provider, server, reset, firewall, firmware or deployment operation.
