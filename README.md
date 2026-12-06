@@ -1,10 +1,11 @@
 # Agent host operations
 
-Optional reusable host-operation source. The original shared
-signed-communications scope contract is under [ops-security](skills/ops-security/SKILL.md).
-This is not a full migration of host/security operations or an installed authority
-service. It never issues grants, verifies signatures, sends messages or grants
-permission to operate a host. Other mapped host-operation source remains pending.
+Optional reusable host-operation source. Project-authority, approval/secret and
+maintenance methods, the original communications scope contract and a literal
+approval-display helper are under [ops-security](skills/ops-security/SKILL.md).
+This is not an installed authority service. It never issues grants, verifies
+hardware signatures, sends messages or grants permission to operate a host.
+Private enforcement and held mapped source remain outside this delivery.
 
 Additional optional procedures:
 
@@ -40,7 +41,9 @@ credential, privilege, cutover and retirement actions retain their own approvals
 Windows access includes its real explicit-target stdin helper; its limitations
 and required caller safeguards are documented, not treated as an authority gate.
 
-Python3.11+ standard library only. Run `python3 -I -B -m unittest discover -s tests -v`.
+Python3.11+ standard library for offline tests. Optional approval rendering needs
+PyGObject/GTK3/Gdk/Pango and timezone data; isolated display tests use Xvfb and
+never sign or execute a proposal. Run `python3 -I -B -m unittest discover -s tests -v`.
 Run the separately pinned marketplace checker with
 `python3 -I -B scripts/validate-marketplace.py /approved/briar-harness-checkout`.
 No live account, credential, service, network or hardware operation in tests.

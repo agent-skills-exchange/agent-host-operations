@@ -1,15 +1,267 @@
 {
   "schema_version": 1,
-  "features": ["guidance", "scope-contract"],
-  "platforms": [{"id": "python-host", "os": "any", "distribution": "any",
-    "version": {"scheme": "none", "constraint": ""}, "architectures": ["any"],
-    "applies_to": ["guidance", "scope-contract"],
-    "support": {"status": "declared", "evidence": []}}],
+  "features": [
+    "guidance",
+    "scope-contract",
+    "approval-display",
+    "operator-procedure"
+  ],
+  "platforms": [
+    {
+      "id": "python-host",
+      "os": "any",
+      "distribution": "any",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "architectures": [
+        "any"
+      ],
+      "applies_to": [
+        "guidance",
+        "scope-contract"
+      ],
+      "support": {
+        "status": "declared",
+        "evidence": []
+      }
+    },
+    {
+      "id": "linux-display",
+      "os": "linux",
+      "distribution": "any",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "architectures": [
+        "any"
+      ],
+      "applies_to": [
+        "approval-display"
+      ],
+      "support": {
+        "status": "declared",
+        "evidence": []
+      }
+    },
+    {
+      "id": "operator-host",
+      "os": "any",
+      "distribution": "any",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "architectures": [
+        "any"
+      ],
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "support": {
+        "status": "declared",
+        "evidence": []
+      }
+    }
+  ],
   "hosts": [],
-  "software": [{"id": "python", "kind": "runtime",
-    "version": {"scheme": "pep440", "constraint": ">=3.11"},
-    "required": true, "applies_to": ["scope-contract"], "platforms": ["python-host"],
-    "installation": {"method": "preinstalled", "package": "python3",
-      "source": "https://www.python.org/", "instructions": "reference.md"}}],
-  "skills": [], "network": [], "credentials": [], "lockfiles": []
+  "software": [
+    {
+      "id": "python",
+      "kind": "runtime",
+      "version": {
+        "scheme": "pep440",
+        "constraint": ">=3.11"
+      },
+      "required": true,
+      "applies_to": [
+        "scope-contract",
+        "approval-display"
+      ],
+      "platforms": [
+        "python-host",
+        "linux-display"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "python3",
+        "source": "https://www.python.org/",
+        "instructions": "reference.md"
+      }
+    },
+    {
+      "id": "pygobject",
+      "kind": "runtime",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "approval-display"
+      ],
+      "platforms": [
+        "linux-display"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "python3-gi",
+        "source": "https://pygobject.gnome.org/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "gtk-gdk-pango",
+      "kind": "runtime",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "approval-display"
+      ],
+      "platforms": [
+        "linux-display"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "GTK3/Gdk/Pango",
+        "source": "https://www.gtk.org/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "tzdata",
+      "kind": "runtime",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "approval-display"
+      ],
+      "platforms": [
+        "linux-display"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "tzdata Europe/London",
+        "source": "https://www.iana.org/time-zones",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "xvfb",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "approval-display"
+      ],
+      "platforms": [
+        "linux-display"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "xvfb",
+        "source": "https://www.x.org/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "openssh",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "openssh",
+        "source": "https://www.openssh.com/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "openssl",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "openssl",
+        "source": "https://www.openssl.org/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "bitwarden",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "existing CLI/SDK",
+        "source": "https://bitwarden.com/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "systemd",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "systemd",
+        "source": "https://systemd.io/",
+        "instructions": "dependency-notes.md"
+      }
+    }
+  ],
+  "skills": [],
+  "network": [],
+  "credentials": [],
+  "lockfiles": []
 }
