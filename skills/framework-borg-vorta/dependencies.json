@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "features": [
+    "guidance",
+    "operator-procedure"
+  ],
+  "platforms": [
+    {
+      "id": "operator-host",
+      "os": "linux",
+      "distribution": "any",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "architectures": [
+        "any"
+      ],
+      "applies_to": [
+        "guidance",
+        "operator-procedure"
+      ],
+      "support": {
+        "status": "declared",
+        "evidence": []
+      }
+    }
+  ],
+  "hosts": [
+    {
+      "id": "separately-authorised-operator-and-target",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": true,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "support": {
+        "status": "declared",
+        "evidence": []
+      }
+    }
+  ],
+  "software": [
+    {
+      "id": "borg",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "borg",
+        "source": "https://www.borgbackup.org/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "vorta",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "vorta",
+        "source": "https://vorta.borgbase.com/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "openssh",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "openssh",
+        "source": "https://www.openssh.com/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "sqlite3",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "sqlite3",
+        "source": "https://www.sqlite.org/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "iproute2",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "iproute2",
+        "source": "https://wiki.linuxfoundation.org/networking/iproute2",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "networkmanager",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "networkmanager",
+        "source": "https://networkmanager.dev/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "systemd",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "systemd",
+        "source": "https://systemd.io/",
+        "instructions": "dependency-notes.md"
+      }
+    }
+  ],
+  "skills": [],
+  "network": [],
+  "credentials": [],
+  "lockfiles": []
+}

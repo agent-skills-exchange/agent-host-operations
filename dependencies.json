@@ -2,6 +2,12 @@
   "format": "agent-skill-collection-v1",
   "status": "source-index",
   "skills": {
+    "framework-borg-vorta": {
+      "manifest": "skills/framework-borg-vorta/dependencies.json"
+    },
+    "mender-hosted": {
+      "manifest": "skills/mender-hosted/dependencies.json"
+    },
     "lab-board-ssh": {
       "manifest": "skills/lab-board-ssh/dependencies.json"
     },

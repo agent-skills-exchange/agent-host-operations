@@ -8,6 +8,10 @@ permission to operate a host. Other mapped host-operation source remains pending
 
 Additional optional procedures:
 
+- [Borg/Vorta backups](skills/framework-borg-vorta/SKILL.md): stable SSH path,
+  profile/exclude/validation decisions, bounded status and real restore evidence.
+- [Hosted Mender](skills/mender-hosted/SKILL.md): tenant/PAT roles, exact artifact/
+  device targeting, shared-client pin policy and updater storage compatibility.
 - [Lab-board SSH](skills/lab-board-ssh/SKILL.md): exact target/key checks,
   bounded transport, private inventory and separate serial/reset ownership.
 - [Windows VM access](skills/windows-vm-access/SKILL.md): verified existing VM,
