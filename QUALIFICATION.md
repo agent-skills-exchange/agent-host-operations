@@ -1,5 +1,22 @@
 # Source qualification
 
+## Self-hosted Foundries and Hetzner Robot source
+
+Both optional packages passed bounded static checks with complete inspection and
+zero findings. The combined collection passes39 offline tests, ten manifests and30
+rejection cases. Private account, host, device, credential, trust and recovery
+state is not shipped. Loading guidance and running source tests perform no live
+provider, server, reset, firewall, firmware or deployment operation.
+
+Foundries guidance preserves the later factory-CA leaf-only device-gateway
+profile and distinguishes earlier public-CA experiments. This source migration
+did not reconcile or qualify the live implementation. Historical CLI/API and
+loader observations need actual version/profile checks before operational use.
+Hetzner manual intervention, host-wide reset and destructive rebuild remain
+separate decisions requiring their actual authority and recovery evidence.
+Local source self-review is not independent review or runtime qualification.
+Earlier findings and the held NixOS candidate below remain unchanged.
+
 ## Backup and Hosted Mender source
 
 framework-borg-vorta and mender-hosted passed bounded static checks with complete
@@ -9,7 +26,7 @@ Historical client/version/API observations are not current compatibility claims.
 No backup, restore, prune, repair, account access, firmware or provider operation
 is performed by loading these packages or running their source tests.
 
-The current combined collection passes32 offline tests, eight manifests and24
+At its delivery the combined collection passed32 offline tests, eight manifests and24
 rejection cases. Private recovery/account/pin/group/materialisation state remains
 operator-owned. Real archive integrity/restore, target-device confirmation and
 rollback acceptance remain independent. Earlier findings below stay disclosed.
