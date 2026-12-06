@@ -1,10 +1,27 @@
 # Agent host operations
 
-Optional reusable host-operation source. Initial slice: the original shared
-signed-communications scope contract under [ops-security](skills/ops-security/SKILL.md).
+Optional reusable host-operation source. The original shared
+signed-communications scope contract is under [ops-security](skills/ops-security/SKILL.md).
 This is not a full migration of host/security operations or an installed authority
 service. It never issues grants, verifies signatures, sends messages or grants
 permission to operate a host. Other mapped host-operation source remains pending.
+
+Additional optional procedures:
+
+- [Harness capsules](skills/harness-capsules/SKILL.md): golden source, dependency
+  overlays, stopped proposals, lifecycle evidence, cutover and recovery.
+- [Cursor workers](skills/cursor-worker/SKILL.md): My Machines architecture,
+  target/repository routing, clone sequence, baseline/profile and health checks.
+- [Authenticated browser research](skills/browser-authenticated-research/SKILL.md):
+  human-browser login, safe exports and temporary localhost-only Mailpit access.
+
+
+These are documentation packages, not shipped deployment implementations or
+proof of live host compatibility. No private inventory, signer/approval broker,
+bootstrap script, account route, session, credential or migration history is
+included. Conditional tools must be preflighted for the selected procedure;
+reading guidance performs no operation or automatic installation. Live host,
+credential, privilege, cutover and retirement actions retain their own approvals.
 
 Python3.11+ standard library only. Run `python3 -I -B -m unittest discover -s tests -v`.
 Run the separately pinned marketplace checker with

@@ -1,6 +1,22 @@
 {
   "format": "agent-skill-collection-v1",
   "status": "source-index",
-  "skills": {"ops-security": {"manifest": "skills/ops-security/dependencies.json"}},
-  "development": {"python": ">=3.11", "dependencies": "standard-library-only"}
+  "skills": {
+    "ops-security": {
+      "manifest": "skills/ops-security/dependencies.json"
+    },
+    "harness-capsules": {
+      "manifest": "skills/harness-capsules/dependencies.json"
+    },
+    "cursor-worker": {
+      "manifest": "skills/cursor-worker/dependencies.json"
+    },
+    "browser-authenticated-research": {
+      "manifest": "skills/browser-authenticated-research/dependencies.json"
+    }
+  },
+  "development": {
+    "python": ">=3.11",
+    "dependencies": "standard-library-only"
+  }
 }
