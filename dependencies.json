@@ -2,6 +2,12 @@
   "format": "agent-skill-collection-v1",
   "status": "source-index",
   "skills": {
+    "lab-board-ssh": {
+      "manifest": "skills/lab-board-ssh/dependencies.json"
+    },
+    "windows-vm-access": {
+      "manifest": "skills/windows-vm-access/dependencies.json"
+    },
     "ops-security": {
       "manifest": "skills/ops-security/dependencies.json"
     },

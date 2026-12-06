@@ -1,0 +1,21 @@
+# Synthetic documentation only: no discoverer, parser or live target.
+schema: operator-defined-example
+boards:
+  example-board:
+    securityClass: development-explicitly-designated
+    accessPolicy: separately-authorised-target-and-operation
+    aliases: [example-board]
+    hostname: board.example.invalid
+    authProfile: operator-owned-private-profile
+    secretRefs: operator-owned-reference-not-a-value
+    endpoints:
+      console_ser2net:
+        host: helper.example.invalid
+        bind: localhost
+        port: 2000
+        interface: /dev/serial/by-id/VERIFIED_INTERFACE
+        baud: 115200
+    observedInventory:
+      observedAt: not-observed
+      evidence: none
+      limits: no-live-identity-or-qualification-claim

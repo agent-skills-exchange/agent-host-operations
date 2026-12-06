@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "features": [
+    "guidance",
+    "operator-procedure",
+    "explicit-target-stdin"
+  ],
+  "platforms": [
+    {
+      "id": "operator-host",
+      "os": "linux",
+      "distribution": "any",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "architectures": [
+        "any"
+      ],
+      "applies_to": [
+        "guidance",
+        "operator-procedure",
+        "explicit-target-stdin"
+      ],
+      "support": {
+        "status": "declared",
+        "evidence": []
+      }
+    }
+  ],
+  "hosts": [
+    {
+      "id": "separately-authorised-operator-and-target",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": true,
+      "applies_to": [
+        "operator-procedure",
+        "explicit-target-stdin"
+      ],
+      "support": {
+        "status": "declared",
+        "evidence": []
+      }
+    }
+  ],
+  "software": [
+    {
+      "id": "bash",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": true,
+      "applies_to": [
+        "explicit-target-stdin"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "bash",
+        "source": "https://www.gnu.org/software/bash/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "coreutils",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": true,
+      "applies_to": [
+        "explicit-target-stdin"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "coreutils",
+        "source": "https://www.gnu.org/software/coreutils/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "ssh",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": true,
+      "applies_to": [
+        "explicit-target-stdin"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "ssh",
+        "source": "https://www.openssh.com/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "vboxmanage",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "VBoxManage",
+        "source": "https://www.virtualbox.org/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "powershell",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure",
+        "explicit-target-stdin"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "powershell",
+        "source": "https://learn.microsoft.com/powershell/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "usbip",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "usbip",
+        "source": "https://www.kernel.org/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "pcanbasic",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "PCANBasic",
+        "source": "https://www.peak-system.com/",
+        "instructions": "dependency-notes.md"
+      }
+    }
+  ],
+  "skills": [],
+  "network": [],
+  "credentials": [],
+  "lockfiles": []
+}

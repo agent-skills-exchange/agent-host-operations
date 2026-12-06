@@ -8,6 +8,11 @@ permission to operate a host. Other mapped host-operation source remains pending
 
 Additional optional procedures:
 
+- [Lab-board SSH](skills/lab-board-ssh/SKILL.md): exact target/key checks,
+  bounded transport, private inventory and separate serial/reset ownership.
+- [Windows VM access](skills/windows-vm-access/SKILL.md): verified existing VM,
+  console-pinned SSH identity, explicit-target PowerShell stdin helper and
+  phase-specific native GUI, storage, recovery and USB/IP evidence limits.
 - [Harness capsules](skills/harness-capsules/SKILL.md): golden source, dependency
   overlays, stopped proposals, lifecycle evidence, cutover and recovery.
 - [Cursor workers](skills/cursor-worker/SKILL.md): My Machines architecture,
@@ -16,12 +21,14 @@ Additional optional procedures:
   human-browser login, safe exports and temporary localhost-only Mailpit access.
 
 
-These are documentation packages, not shipped deployment implementations or
+These are procedural packages, not shipped deployment implementations or
 proof of live host compatibility. No private inventory, signer/approval broker,
 bootstrap script, account route, session, credential or migration history is
 included. Conditional tools must be preflighted for the selected procedure;
 reading guidance performs no operation or automatic installation. Live host,
 credential, privilege, cutover and retirement actions retain their own approvals.
+Windows access includes its real explicit-target stdin helper; its limitations
+and required caller safeguards are documented, not treated as an authority gate.
 
 Python3.11+ standard library only. Run `python3 -I -B -m unittest discover -s tests -v`.
 Run the separately pinned marketplace checker with
