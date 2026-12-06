@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "features": ["guidance", "scope-contract"],
+  "platforms": [{"id": "python-host", "os": "any", "distribution": "any",
+    "version": {"scheme": "none", "constraint": ""}, "architectures": ["any"],
+    "applies_to": ["guidance", "scope-contract"],
+    "support": {"status": "declared", "evidence": []}}],
+  "hosts": [],
+  "software": [{"id": "python", "kind": "runtime",
+    "version": {"scheme": "pep440", "constraint": ">=3.11"},
+    "required": true, "applies_to": ["scope-contract"], "platforms": ["python-host"],
+    "installation": {"method": "preinstalled", "package": "python3",
+      "source": "https://www.python.org/", "instructions": "reference.md"}}],
+  "skills": [], "network": [], "credentials": [], "lockfiles": []
+}
