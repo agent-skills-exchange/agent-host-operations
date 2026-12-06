@@ -2,6 +2,12 @@
   "format": "agent-skill-collection-v1",
   "status": "source-index",
   "skills": {
+    "foundries-self-hosted": {
+      "manifest": "skills/foundries-self-hosted/dependencies.json"
+    },
+    "hetzner-robot": {
+      "manifest": "skills/hetzner-robot/dependencies.json"
+    },
     "framework-borg-vorta": {
       "manifest": "skills/framework-borg-vorta/dependencies.json"
     },

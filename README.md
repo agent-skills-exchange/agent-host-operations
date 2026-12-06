@@ -8,6 +8,10 @@ permission to operate a host. Other mapped host-operation source remains pending
 
 Additional optional procedures:
 
+- [Self-hosted Foundries](skills/foundries-self-hosted/SKILL.md): separate factory
+  trust, login/TUF/OTA evidence, client/build limits and recovery boundaries.
+- [Hetzner Robot](skills/hetzner-robot/SKILL.md): exact host/reset/Rescue decisions,
+  vendor-contact separation, storage recovery and stateless firewall evidence.
 - [Borg/Vorta backups](skills/framework-borg-vorta/SKILL.md): stable SSH path,
   profile/exclude/validation decisions, bounded status and real restore evidence.
 - [Hosted Mender](skills/mender-hosted/SKILL.md): tenant/PAT roles, exact artifact/
