@@ -1,0 +1,556 @@
+{
+  "schema_version": 1,
+  "features": [
+    "guidance",
+    "operator-procedure"
+  ],
+  "platforms": [
+    {
+      "id": "operator-host",
+      "os": "linux",
+      "distribution": "any",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "architectures": [
+        "any"
+      ],
+      "applies_to": [
+        "guidance",
+        "operator-procedure"
+      ],
+      "support": {
+        "status": "declared",
+        "evidence": []
+      }
+    }
+  ],
+  "hosts": [
+    {
+      "id": "separately-authorised-operator-and-target",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": true,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "support": {
+        "status": "declared",
+        "evidence": []
+      }
+    }
+  ],
+  "software": [
+    {
+      "id": "openssh",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "openssh",
+        "source": "https://www.openssh.com/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "iproute2",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "iproute2",
+        "source": "https://wiki.linuxfoundation.org/networking/iproute2",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "networkmanager",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "networkmanager",
+        "source": "https://networkmanager.dev/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "wireguard",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "wireguard",
+        "source": "https://www.wireguard.com/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "proxmox",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "proxmox",
+        "source": "https://www.proxmox.com/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "qemu",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "qemu",
+        "source": "https://www.qemu.org/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "lxc",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "lxc",
+        "source": "https://linuxcontainers.org/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "systemd",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "systemd",
+        "source": "https://systemd.io/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "docker",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "docker",
+        "source": "https://www.docker.com/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "gh",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "gh",
+        "source": "https://cli.github.com/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "rsync",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "rsync",
+        "source": "https://rsync.samba.org/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "tar",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "tar",
+        "source": "https://www.gnu.org/software/tar/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "nftables",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "nftables",
+        "source": "https://netfilter.org/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "openzfs",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "openzfs",
+        "source": "https://openzfs.org/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "smartctl",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "smartctl",
+        "source": "https://www.smartmontools.org/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "chrony",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "chrony",
+        "source": "https://chrony-project.org/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "freecad",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "freecad",
+        "source": "https://www.freecad.org/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "blender",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "blender",
+        "source": "https://www.blender.org/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "openscad",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "openscad",
+        "source": "https://openscad.org/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "xvfb",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "xvfb",
+        "source": "https://www.x.org/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "gmsh",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "gmsh",
+        "source": "https://gmsh.info/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "home-assistant",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "home-assistant",
+        "source": "https://www.home-assistant.io/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "glib",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "glib",
+        "source": "https://docs.gtk.org/glib/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "postfix",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "postfix",
+        "source": "https://www.postfix.org/",
+        "instructions": "dependency-notes.md"
+      }
+    }
+  ],
+  "skills": [],
+  "network": [],
+  "credentials": [],
+  "lockfiles": []
+}

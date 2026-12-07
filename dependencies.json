@@ -34,6 +34,15 @@
     },
     "agent-runtime-security": {
       "manifest": "skills/agent-runtime-security/dependencies.json"
+    },
+    "host-access": {
+      "manifest": "skills/host-access/dependencies.json"
+    },
+    "kill-switch": {
+      "manifest": "skills/kill-switch/dependencies.json"
+    },
+    "nixos-agent-host": {
+      "manifest": "skills/nixos-agent-host/dependencies.json"
     }
   },
   "development": {
