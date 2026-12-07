@@ -1,0 +1,388 @@
+{
+  "schema_version": 1,
+  "features": [
+    "guidance",
+    "operator-procedure"
+  ],
+  "platforms": [
+    {
+      "id": "operator-host",
+      "os": "linux",
+      "distribution": "any",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "architectures": [
+        "any"
+      ],
+      "applies_to": [
+        "guidance",
+        "operator-procedure"
+      ],
+      "support": {
+        "status": "declared",
+        "evidence": []
+      }
+    }
+  ],
+  "hosts": [
+    {
+      "id": "separately-authorised-operator-and-target",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": true,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "support": {
+        "status": "declared",
+        "evidence": []
+      }
+    }
+  ],
+  "software": [
+    {
+      "id": "python3",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "python3",
+        "source": "https://www.python.org/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "bash",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "bash",
+        "source": "https://www.gnu.org/software/bash/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "util-linux",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "util-linux",
+        "source": "https://www.kernel.org/pub/linux/utils/util-linux/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "procps",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "procps",
+        "source": "https://gitlab.com/procps-ng/procps",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "coreutils",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "coreutils",
+        "source": "https://www.gnu.org/software/coreutils/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "awk",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "awk",
+        "source": "https://www.gnu.org/software/gawk/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "sudo",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "sudo",
+        "source": "https://www.sudo.ws/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "zenity",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "zenity",
+        "source": "https://gitlab.gnome.org/GNOME/zenity",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "fprintd",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "fprintd",
+        "source": "https://fprint.freedesktop.org/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "yubikey-manager",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "yubikey-manager",
+        "source": "https://developers.yubico.com/yubikey-manager/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "networkmanager",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "networkmanager",
+        "source": "https://networkmanager.dev/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "systemd",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "systemd",
+        "source": "https://systemd.io/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "openssh",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "openssh",
+        "source": "https://www.openssh.com/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "openssl",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "openssl",
+        "source": "https://www.openssl.org/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "pygobject",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "pygobject",
+        "source": "https://pygobject.gnome.org/",
+        "instructions": "dependency-notes.md"
+      }
+    },
+    {
+      "id": "libnotify",
+      "kind": "tool",
+      "version": {
+        "scheme": "none",
+        "constraint": ""
+      },
+      "required": false,
+      "applies_to": [
+        "operator-procedure"
+      ],
+      "platforms": [
+        "operator-host"
+      ],
+      "installation": {
+        "method": "preinstalled",
+        "package": "libnotify",
+        "source": "https://gitlab.gnome.org/GNOME/libnotify",
+        "instructions": "dependency-notes.md"
+      }
+    }
+  ],
+  "skills": [],
+  "network": [],
+  "credentials": [],
+  "lockfiles": []
+}

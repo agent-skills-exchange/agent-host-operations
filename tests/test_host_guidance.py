@@ -5,7 +5,7 @@ import re
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-NAMES = {'harness-capsules', 'cursor-worker', 'browser-authenticated-research'}
+NAMES = {'harness-capsules', 'cursor-worker', 'browser-authenticated-research', 'nixos-agent-host'}
 
 
 def text(name):
@@ -16,7 +16,7 @@ def text(name):
 class HostGuidance(unittest.TestCase):
     def test_collection_contains_independent_procedural_packages(self):
         index = json.loads((ROOT/'dependencies.json').read_text())
-        self.assertEqual(set(index['skills']), NAMES | {'ops-security', 'lab-board-ssh', 'windows-vm-access', 'framework-borg-vorta', 'mender-hosted', 'foundries-self-hosted', 'hetzner-robot', 'agent-runtime-security'})
+        self.assertEqual(set(index['skills']), (NAMES | {'ops-security', 'lab-board-ssh', 'windows-vm-access', 'framework-borg-vorta', 'mender-hosted', 'foundries-self-hosted', 'hetzner-robot', 'agent-runtime-security'}) | {'host-access', 'kill-switch', 'nixos-agent-host'})
         for name in NAMES:
             path = ROOT/'skills'/name
             self.assertEqual({p.name for p in path.iterdir()},
@@ -71,6 +71,15 @@ class HostGuidance(unittest.TestCase):
                        'not API/CLI credentials', 'not prove product', 'OTP',
                        'same browser', 'actual product boundary'):
             self.assertTrue(phrase in data, phrase)
+
+    def test_nixos_keeps_real_sandbox_cold_boot_and_desktop_gates(self):
+        data = text('nixos-agent-host')
+        for phrase in ('Nix build isolation does not', 'two independent access paths',
+                       'cold-boot interface names', 'DynamicUser', 'bubblewrap',
+                       'outside configured writable roots', 'system message-bus',
+                       'nixos-rebuild boot', 'Xvfb', 'libgbm', 'suspend/resume'):
+            self.assertTrue(phrase in data, phrase)
+        self.assertIn('agent-engineering-workflows/blob/main/skills/nix-devshell', data)
 
 
 if __name__ == '__main__':

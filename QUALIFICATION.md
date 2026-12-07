@@ -109,3 +109,14 @@ and an external-reference caveat. It is not included or waived here.
 Offline documentation/contract tests and pinned manifest checks do not
 prove platform support. Real operations require their actual independently
 verified authority and acceptance evidence.
+
+## Remaining host source: limits
+
+Host-access, kill-switch and NixOS guidance preserve their existing scanner
+findings; source publication requires separately signed exact acceptance,
+not a clean scan. Host access and NixOS are procedural guidance. Kill-switch
+helpers retain real process/sudo capabilities and external caller authority.
+Tests use fake GUI/sudo/process state, not live authentication, privilege,
+hardware shutdown or runtime enforcement. The documented target flake.lock
+is external operator-owned input, not a supplied validated configuration.
+No key/guard/watchdog/root installer, inventory or private policy is shipped.

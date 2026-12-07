@@ -53,3 +53,12 @@ are retained. See LICENSE and NOTICE.md. No installed policy, signer registry,
 private account/host settings or source history is included.
 
 Assisted-by: Briar
+
+## Remaining optional host source
+
+- [host-access](skills/host-access/SKILL.md)
+- [kill-switch](skills/kill-switch/SKILL.md)
+- [nixos-agent-host](skills/nixos-agent-host/SKILL.md)
+
+These packages remain optional. Source inclusion grants no host access,
+privilege, process-stop or installation authority. See QUALIFICATION.md.
